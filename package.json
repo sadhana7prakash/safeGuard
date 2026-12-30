@@ -1,0 +1,21 @@
+{
+  "name": "safeguard-sos-prototype",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "SafeGuard SOS personal safety prototype (no official emergency numbers connected). Zero-dependency ES module web app & PWA runnable directly in VS Code.",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node server.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.2.1",
+    "@capacitor/core": "^9.2.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.2.1"
+  }
+}

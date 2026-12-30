@@ -1,0 +1,18 @@
+{
+  "name": "SafeGuard SOS — Prototype",
+  "short_name": "SafeGuard",
+  "description": "Personal safety prototype with SOS countdown, GPS capture, rear/front camera 1-minute recording, family contacts, and voice trigger alerts.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#090d16",
+  "theme_color": "#ef4444",
+  "icons": [
+    {
+      "src": "/public/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
